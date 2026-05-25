@@ -1,0 +1,1 @@
+import{b as s,h as i}from"./contract-CNVz83zJ.js";import{F as n}from"./fixednumber-cJvt5Jkc.js";function a(r,e){s(typeof r=="string","value must be a string","value",r);let t=18;return t=i(e,"unit"),n.fromString(r,{decimals:t,width:512}).value}function o(r){return a(r,18)}export{o as p};
